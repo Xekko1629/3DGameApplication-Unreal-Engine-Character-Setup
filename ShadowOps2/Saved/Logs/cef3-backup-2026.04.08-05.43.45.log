@@ -1,0 +1,15 @@
+[28856:28860:0408/144149.457:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[28856:27840:0408/144149.619:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[28856:28860:0408/144149.674:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[14384:12264:0408/144154.364:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-482BF0AEDFFFBD7EC7DBEE16B0DA7BE8 will be ignored
+[28856:10376:0408/144156.376:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[28856:28860:0408/144157.402:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[28856:28860:0408/144157.403:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[28856:28860:0408/144157.403:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[28856:28860:0408/144157.403:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[28856:10376:0408/144157.408:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[28856:28860:0408/144158.367:ERROR:device_event_log_impl.cc(196)] [14:41:58.367] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[28856:10376:0408/144208.517:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[27880:28088:0408/144213.372:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[27880:28088:0408/144213.372:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[28856:28860:0408/144345.189:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
