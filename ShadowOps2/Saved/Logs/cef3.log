@@ -1,9 +1,8 @@
-[16676:19396:0408/163331.722:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[16676:12540:0408/163331.843:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[16676:19396:0408/163331.890:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[21516:2916:0408/163337.041:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-ACB01543ADC41FA6C95E4966CDF9BAF4 will be ignored
-[16676:19396:0408/163337.704:ERROR:device_event_log_impl.cc(196)] [16:33:37.383] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[16676:30816:0408/163402.339:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[16676:30816:0408/165455.282:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[13480:31292:0408/165516.681:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[16676:19396:0408/174441.724:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[13164:23564:0420/115830.992:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13164:23448:0420/115831.111:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[13164:23564:0420/115831.174:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[13164:23564:0420/115838.752:ERROR:device_event_log_impl.cc(196)] [11:58:38.429] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[19980:31216:0420/115840.653:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C136F4B303E328E92399A63962125A36 will be ignored
+[13164:7136:0420/115846.400:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[13164:7136:0420/115921.299:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[13164:23564:0420/130815.454:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

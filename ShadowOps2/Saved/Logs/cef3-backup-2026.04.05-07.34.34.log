@@ -1,6 +1,0 @@
-[19468:9036:0405/162507.815:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[19468:35028:0405/162508.029:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[19468:9036:0405/162508.107:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[28184:17076:0405/162516.537:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-FE2C697889357B4FC2FA5DF5E5F42438 will be ignored
-[33976:33940:0405/163146.309:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 8-D29354E1263CBB896E171C2B3EBB6967 will be ignored
-[19468:9036:0405/163434.154:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

@@ -1,0 +1,36 @@
+[36520:4264:0415/162346.823:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[36520:34316:0415/162346.943:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[36520:4264:0415/162347.004:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[36520:4264:0415/162352.558:ERROR:device_event_log_impl.cc(196)] [16:23:52.220] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[28124:33024:0415/162352.892:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-D6AC399E162D7243E79ECC3AF891461D will be ignored
+[36520:31912:0415/162355.899:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[36520:4264:0415/162356.893:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[36520:4264:0415/162356.893:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[36520:4264:0415/162356.893:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[36520:4264:0415/162356.893:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[36520:31912:0415/162356.903:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[36520:31912:0415/162400.483:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[21092:16668:0415/162404.895:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21092:16668:0415/162406.692:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21092:33296:0415/162406.758:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21092:33296:0415/162406.759:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21092:33296:0415/162406.761:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22736:8388:0415/162407.037:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[22736:8388:0415/162407.040:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[22736:8388:0415/162407.161:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[22736:8388:0415/162407.161:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[22736:8388:0415/162407.240:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[22736:8388:0415/162407.240:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[22736:8388:0415/162407.240:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[21092:33296:0415/162407.240:WARNING:stun_port.cc(442)] Port[fb2400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21092:33296:0415/162407.241:WARNING:stun_port.cc(442)] Port[1cf5c00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21092:33296:0415/162407.241:WARNING:stun_port.cc(442)] Port[1cf6000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[22736:8388:0415/162407.241:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[22736:8388:0415/162407.241:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[22736:8388:0415/162407.241:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[21092:33296:0415/162407.241:WARNING:stun_port.cc(442)] Port[fb2400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21092:33296:0415/162407.241:WARNING:stun_port.cc(442)] Port[1cf5c00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21092:33296:0415/162407.242:WARNING:stun_port.cc(442)] Port[1cf6000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20908:30980:0415/162615.923:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[20908:30980:0415/162615.925:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[36520:4264:0415/174153.482:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
